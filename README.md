@@ -70,7 +70,7 @@ python3 pywebview/server.py
 docker build . -f Dockerfile.prepare -o . && docker build . -o out
 ```
 
-Resultados en `out/`.
+Output goes to `out/`.
 
 ## Supported version
 
