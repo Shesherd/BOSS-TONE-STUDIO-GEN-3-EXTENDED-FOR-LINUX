@@ -1,0 +1,812 @@
+/*
+  BTS UI Enhancements — animations, glow, glassmorphism, micro-interactions
+  Uses CSS variables defined in bts-themes.css
+*/
+
+/* -------------------------------------------
+   Smooth transitions on all interactive elements
+   ------------------------------------------- */
+.bts-tab-style div label,
+.bts-group-button-small-style label,
+.bts-group-button-xs-style label,
+.bts-group-button-mono-small-style label,
+.bts-icon-group-button-style label,
+.bts-push-button-style,
+.bts-tap-circle-button-style,
+.bts-setting-back-push-button-style,
+.bts-edit-push-button-style,
+.bts-latch-button-style,
+.bts-menu-button-style,
+.patch-select-push-button-style,
+.bts-patch-list-style label,
+.bts-patch-list-pc-style label,
+.bts-select-box-style,
+.bts-librarian-table-style td,
+.bts-librarian-liveset-table-style td,
+.bts-librarian-table-style th,
+.bts-librarian-liveset-table-style th,
+.bts-numpad-style div,
+.item-dial-style,
+.bts-spinner-small-font-style,
+.bts-spinner-small-font-style input,
+.bts-slider-v-style div,
+.bts-slider-y-style div,
+.bts-slider-x-style div,
+.bts-dialog-wrapper,
+.chain-block,
+.chain-block .bgrSelected,
+.chain-block .bgrBlock,
+.chain-block .bgrOverlay,
+.bts-switch-toggle-button-style,
+.tap-hover {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* -------------------------------------------
+   Glow effects on accent elements
+   ------------------------------------------- */
+
+/* Tabs: checked state with glow */
+.bts-tab-style div label[checked] {
+  color: var(--accent);
+  box-shadow: inset 0 -4px 0 0 var(--accent), 0 0 16px var(--accent-glow-strong);
+}
+
+/* Legacy tabs: hover + checked glow */
+.item-tab-style div label:hover {
+  box-shadow: inset 0 -4px 0 0 var(--accent) !important;
+}
+.item-tab-style div label[checked] {
+  box-shadow: inset 0 -4px 0 0 var(--accent), 0 0 14px var(--accent-glow-intense) !important;
+}
+
+/* Group buttons: checked with glow */
+.bts-group-button-small-style input[type="radio"]:checked + label,
+.bts-group-button-xs-style input[type="radio"]:checked + label {
+  box-shadow: 0 0 16px var(--accent-glow-strong), 0px 0px 0px 1px transparent inset;
+}
+
+/* Legacy group button checked glow */
+.item-group-button-style input[type="radio"]:checked + label {
+  box-shadow: 0 0 14px var(--accent-glow-intense);
+}
+
+/* KTN navi group button checked glow */
+.ktn-navi-group-button-style input[type="radio"]:checked + label {
+  box-shadow: 0 0 14px var(--accent-glow-strong);
+}
+
+/* KTN menu button checked glow */
+.ktn-menu-button-style input[type="radio"]:checked + label {
+  box-shadow: 0px 0px 0px 3px var(--accent), 0 0 14px var(--accent-glow-intense) !important;
+}
+
+/* KTN latch button checked glow */
+.ktn-latch-button-style input[type="radio"]:checked + label {
+  box-shadow: 0 0 14px var(--accent-glow-strong);
+}
+
+/* KTN toggle button checked glow */
+.ktn-toggle-button-style input[type="radio"]:checked + label {
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* KTN LED on with animated pulse glow */
+.ktn-led-on-style {
+  animation: ledPulse 1.5s ease-in-out infinite !important;
+  box-shadow: 0 0 10px var(--accent-glow-strong) !important;
+}
+
+@keyframes ledPulse {
+  0%, 100% { box-shadow: 0 0 6px var(--accent-glow); }
+  50% { box-shadow: 0 0 16px var(--accent-glow-strong); }
+}
+
+.ktn-led-key-on-style {
+  box-shadow: 0 0 8px var(--accent-glow-intense) !important;
+}
+
+/* Icon buttons: hover glow */
+.bts-icon-group-button-style label:hover {
+  opacity: 0.8;
+  filter: brightness(1.2);
+  transform: scale(1.05);
+}
+
+.bts-icon-group-button-style input[type="radio"]:checked + label {
+  opacity: 1.0;
+  filter: brightness(1.3);
+  transform: scale(1.08);
+}
+
+/* Push buttons with accent: hover glow */
+.item-push-button-style[style*='color: rgb(51, 214, 255);']:not(.disabled-blue):hover,
+.item-push-button-style[style*='color: rgb(230, 43, 14);']:not(.disabled-blue):hover,
+.item-push-button-style[style*='color: rgb(187, 134, 252);']:not(.disabled-blue):hover,
+.item-push-button-style[style*='color: rgb(46, 204, 113);']:not(.disabled-blue):hover,
+.item-push-button-style[style*='color: rgb(255, 152, 0);']:not(.disabled-blue):hover {
+  box-shadow: 0 0 14px var(--accent-glow);
+}
+
+/* -------------------------------------------
+   Glassmorphism for popups/dialogs
+   ------------------------------------------- */
+.bts-dialog-wrapper {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.page-popup-wrapper {
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Select popups */
+.bts-select-list-style,
+.bts-patch-list-style,
+.bts-numpad-style {
+  background-color: rgba(26, 28, 31, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* -------------------------------------------
+   Enhance scrollbar
+   ------------------------------------------- */
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--scrollbar-thumb-hover);
+}
+
+::-webkit-scrollbar-track {
+  background-color: rgba(26, 28, 31, 0.5);
+}
+
+/* -------------------------------------------
+   Progress bar: shimmer animation
+   ------------------------------------------- */
+.bts-progress-bar-style div {
+  background: linear-gradient(90deg, var(--accent), var(--accent-light), var(--accent));
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* -------------------------------------------
+   Buttons: hover lift and glow
+   ------------------------------------------- */
+.bts-tap-circle-button-style:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px var(--accent-glow-strong);
+  background-color: #5A5C5E;
+}
+
+.bts-tap-circle-button-style:active {
+  transform: scale(0.95);
+}
+
+.bts-latch-button-style:hover,
+.bts-menu-button-style:hover {
+  filter: brightness(1.3);
+}
+
+/* Edit button hover */
+.bts-edit-push-button-style:hover {
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  transform: translateY(-1px);
+}
+
+/* -------------------------------------------
+   Text input focus glow (all variants)
+   ------------------------------------------- */
+.bts-spinner-small-font-style input[type="text"]:focus,
+.item-text-input-style input[type="text"]:focus,
+.bts-librarian-text-input-style input[type="text"]:focus,
+.ktn-hidden-spinner-style input[type="text"]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow-intense);
+  outline: none;
+}
+
+/* -------------------------------------------
+   Select box focus/hover glow
+   ------------------------------------------- */
+.bts-select-box-style:hover {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+/* -------------------------------------------
+   Patch select button
+   ------------------------------------------- */
+.patch-select-push-button-style:hover {
+  filter: brightness(1.2);
+  transform: translateX(2px);
+}
+
+/* -------------------------------------------
+   Chain effects enhancements
+   ------------------------------------------- */
+.chain-block {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.chain-block:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.15);
+}
+
+.chain-block .bgrBlock {
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.chain-block.isSelected .bgrBlock {
+  box-shadow: 0 0 20px var(--accent-glow-strong);
+}
+
+.chain-block .chainTypeName {
+  transition: all 0.2s;
+  font-size: 8px;
+  color: #8899AA;
+  background-color: rgba(232, 232, 232, 0.9);
+  border-color: var(--accent);
+}
+
+.chain-block.isSelected .chainTypeName {
+  color: var(--accent);
+  background-color: var(--accent-subtle-bg);
+}
+
+/* -------------------------------------------
+   Librarian table row hover
+   ------------------------------------------- */
+.bts-librarian-table-style tr:hover td,
+.bts-librarian-liveset-table-style tr:hover td {
+  background-color: var(--accent-subtle-bg) !important;
+}
+
+/* Selected librarian row glow */
+.librarian-select-liveset-pc .librarian-patch-table-pc {
+  box-shadow: inset 0 -2px 0 0 var(--accent), inset 2px 0 0 0 var(--accent), inset -2px 0 0 0 var(--accent);
+}
+.librarian-select-liveset-pc .librarian-liveset-info-block-pc {
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 0 2px 0 0 var(--accent), inset 2px 0 0 0 var(--accent), inset -2px 0 0 0 var(--accent);
+}
+.librarian-select-liveset-pc .librarian-patch-table-pc .librarian-patch-cell-pc {
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 2px 0 0 0 var(--accent), inset -1px 0 0 0 var(--accent);
+}
+.librarian-select-liveset-pc .librarian-patch-table-pc .librarian-select-patch-cell-pc {
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 4px 0 0 0 var(--accent), inset -1px 0 0 0 var(--accent);
+}
+
+/* -------------------------------------------
+   Dial glow on hover/active
+   ------------------------------------------- */
+.bts-dial-style:hover canvas,
+.bts-dial-dialog-style:hover canvas {
+  filter: drop-shadow(0 0 8px var(--accent-glow-intense));
+}
+
+/* -------------------------------------------
+   Slider knob enhancements
+   ------------------------------------------- */
+.bts-slider-y-style div {
+  box-shadow: 0 0 8px var(--accent-glow);
+  transition: box-shadow 0.2s, transform 0.1s;
+}
+
+.bts-slider-y-style div:hover {
+  box-shadow: 0 0 18px var(--accent-glow-strong);
+  transform: scale(1.15);
+}
+
+.bts-slider-y-style div:active {
+  transform: scale(0.95);
+}
+
+.bts-slider-v-style div:hover,
+.bts-slider-x-style div:hover {
+  filter: brightness(1.3);
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* -------------------------------------------
+   Header tabs: enhanced transition
+   ------------------------------------------- */
+.bts-tab-style div label {
+  position: relative;
+  overflow: hidden;
+}
+
+.bts-tab-style div label::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-color: var(--accent);
+  transform: scaleX(0);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bts-tab-style div label[checked]::after {
+  transform: scaleX(1);
+  box-shadow: 0 0 10px var(--accent-glow-strong);
+}
+
+/* -------------------------------------------
+   Numpad button press
+   ------------------------------------------- */
+.bts-numpad-style div {
+  transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bts-numpad-style div:active {
+  transform: scale(0.92);
+  background-color: var(--accent-subtle-bg) !important;
+}
+
+/* -------------------------------------------
+   Switch toggle smooth
+   ------------------------------------------- */
+.bts-switch-toggle-button-style p {
+  transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bts-switch-toggle-button-style:active p {
+  transform: scale(0.9);
+}
+
+/* -------------------------------------------
+   Fade in enhancement for dynamic content
+   ------------------------------------------- */
+.bts-popup-wrapper,
+.page-popup-wrapper {
+  animation: enhancedFadeIn 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes enhancedFadeIn {
+  0% { opacity: 0; backdrop-filter: blur(0px); }
+  100% { opacity: 1; backdrop-filter: blur(4px); }
+}
+
+/* Slide up enhancement */
+@keyframes enhancedSlideUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.bts-dialog-wrapper {
+  animation: enhancedSlideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* -------------------------------------------
+   Flashing animation smoothness
+   ------------------------------------------- */
+@keyframes smoothFlash {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.bts-loading-frame-style {
+  animation-name: smoothFlash;
+  animation-duration: 1.2s;
+}
+
+/* -------------------------------------------
+   KTNA knob subtle glow on hover
+   ------------------------------------------- */
+.ktn-knob-style:hover {
+  filter: drop-shadow(0 0 8px var(--accent-glow-intense));
+}
+
+/* -------------------------------------------
+   Block name text improvements
+   ------------------------------------------- */
+.blockName {
+  font-family: RobotoCondensedBold;
+  letter-spacing: 0.5px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+
+/* -------------------------------------------
+   Menu page items hover
+   ------------------------------------------- */
+.bts-menu-list-style label:hover {
+  background-color: var(--accent-subtle-bg);
+  padding-left: 20px;
+}
+
+/* -------------------------------------------
+   Setting menu button
+   ------------------------------------------- */
+.bts-setting-menu-btn-style:hover {
+  filter: brightness(1.2);
+  transform: rotate(8deg);
+}
+
+/* -------------------------------------------
+   Select box enhancement
+   ------------------------------------------- */
+.bts-select-box-style:hover {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 8px var(--accent-glow);
+}
+
+/* Stompbox select box selected glow */
+.stompbox-select-box--selected {
+  box-shadow: 0 0 14px var(--accent-glow-strong);
+}
+
+/* -------------------------------------------
+   Disabled state: keep it subtle
+   ------------------------------------------- */
+.bts-group-button-small-style.disabled label,
+.bts-group-button-xs-style.disabled label {
+  transition: none;
+  filter: none;
+}
+
+/* -------------------------------------------
+   Back button hover
+   ------------------------------------------- */
+.bts-setting-back-push-button-style:hover {
+  filter: brightness(1.3);
+  transform: translateX(-2px);
+}
+
+/* -------------------------------------------
+   Animated gradient for header
+   ------------------------------------------- */
+#top-header {
+  background: linear-gradient(135deg, var(--header-bg-start) 0%, var(--header-bg-mid) 50%, var(--header-bg-start) 100%) !important;
+  background-size: 200% 200% !important;
+  animation: headerGradient 8s ease-in-out infinite !important;
+}
+
+@keyframes headerGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header logo subtle glow */
+#top-header-boss-logo {
+  filter: drop-shadow(0 0 8px var(--accent-glow));
+  transition: filter 0.4s;
+}
+
+#top-header-boss-logo:hover {
+  filter: drop-shadow(0 0 20px var(--accent-glow-strong));
+}
+
+/* -------------------------------------------
+   Ambient background subtle animation
+   ------------------------------------------- */
+#top {
+  position: relative;
+  overflow: hidden;
+}
+
+#top::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at 50% 0%, var(--ambient-glow) 0%, transparent 60%);
+  pointer-events: none;
+  animation: ambientGlow 6s ease-in-out infinite alternate;
+}
+
+@keyframes ambientGlow {
+  0% { opacity: 0.5; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.05); }
+}
+
+/* -------------------------------------------
+   Side panel (patch list) subtle border glow
+   ------------------------------------------- */
+#patch-list {
+  position: relative;
+}
+
+#patch-list::after {
+  content: '';
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, transparent 0%, var(--accent-border-line) 50%, transparent 100%);
+}
+
+/* Librarian user-patch-cell accent bar */
+.bts-patch-list-pc-style .librarian-select-user-patch-cell {
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 4px 0 0 0 var(--accent);
+}
+.bts-patch-list-pc-style input[type="radio"]:checked + label.librarian-select-user-patch-cell {
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 4px 0 0 0 var(--accent);
+}
+
+/* -------------------------------------------
+   Librarian table enhancements (hover + sortable)
+   ------------------------------------------- */
+.librarian-table td {
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.librarian-table tr:hover td {
+  background-color: var(--accent-subtle-bg) !important;
+}
+
+#librarian-liveset-table .sortable-placeholder,
+#librarian-patch-table .sortable-placeholder {
+  border-bottom: 2px solid var(--accent) !important;
+  background-color: var(--accent-subtle-bg);
+}
+
+.librarian-patch-table-pc .sortable-placeholder-pc,
+.librarian-table .ui-sortable-placeholder,
+.librarian-liveset-table .ui-sortable-placeholder {
+  border-bottom: 2px solid var(--accent) !important;
+  background-color: var(--accent-subtle-bg);
+}
+
+.librarian-patch-table-pc .librarian-liveset-info-block-pc {
+  border-right: 2px solid var(--accent) !important;
+}
+
+/* -------------------------------------------
+   System button hover
+   ------------------------------------------- */
+#top-header-system-btn:hover {
+  opacity: 1 !important;
+  filter: drop-shadow(0 0 12px var(--accent-glow-strong));
+  transform: scale(1.08);
+}
+
+/* -------------------------------------------
+   WRITE / CLEAR buttons enhancement
+   ------------------------------------------- */
+#patch-write-btn:hover,
+#patch-clear-btn:hover {
+  background-color: var(--accent-subtle-btn-bg) !important;
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 18px var(--accent-glow-strong) !important;
+  transform: translateY(-1px);
+}
+
+#patch-write-btn:active,
+#patch-clear-btn:active {
+  transform: translateY(0px);
+  background-color: var(--accent-subtle-btn-bg-active) !important;
+}
+
+/* -------------------------------------------
+   Scrollbar enhancement for larger screens
+   ------------------------------------------- */
+@media (min-width: 1025px) {
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--scrollbar-thumb);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
+  }
+
+  ::-webkit-scrollbar-track {
+    background-color: rgba(26, 28, 31, 0.8);
+  }
+}
+
+/* -------------------------------------------
+   Page transitions smooth
+   ------------------------------------------- */
+.page-flexible-style:not(#system-close-btn-page) {
+  animation: pageFadeIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes pageFadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* -------------------------------------------
+   Tiny chain blocks glow
+   ------------------------------------------- */
+.tiny-chain-block {
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.tiny-chain-block:hover {
+  transform: scale(1.15);
+  filter: brightness(1.3);
+}
+
+/* -------------------------------------------
+   Dialog title bar enhancement
+   ------------------------------------------- */
+.bts-dialog-wrapper .dialog-title {
+  font-family: RobotoCondensedBold;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+/* -------------------------------------------
+   KTN label hover
+   ------------------------------------------- */
+.ktn-label-style:hover {
+  color: var(--accent) !important;
+  transition: color 0.2s;
+}
+
+/* -------------------------------------------
+   KTN toggle button enhancement
+   ------------------------------------------- */
+.ktn-toggle-button-style:hover {
+  filter: brightness(1.2);
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* -------------------------------------------
+   Tone Central cards
+   ------------------------------------------- */
+.tonecentral-item {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tonecentral-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border-color: var(--accent-border);
+}
+
+/* Tone Central selected items glow */
+#tone-central-liveset-list input[type="radio"]:checked + label,
+#tone-central-patch-list input[type="radio"]:checked + label {
+  background-color: var(--sidebar-highlight) !important;
+  box-shadow: inset 0 -1px 0 0 rgba(255,255,255,0.32), inset 4px 0 0 0 var(--accent) !important;
+}
+
+/* -------------------------------------------
+   Menu sidebar (System, etc.)
+   ------------------------------------------- */
+.bts-menu-list-pc-style input[type="radio"]:checked + label {
+  background: linear-gradient(90deg, var(--accent), var(--accent) 4px, var(--sidebar-highlight) 4px, var(--sidebar-highlight) 100%) !important;
+}
+
+.bts-menu-list-pc-style label {
+  position: relative;
+}
+
+.bts-menu-list-pc-style label:hover {
+  background-color: var(--sidebar-hover) !important;
+}
+
+/* Sidebar checked item glow */
+.bts-menu-list-pc-style input[type="radio"]:checked + label::after {
+  content: '';
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  box-shadow: 0 0 10px var(--accent-glow-strong);
+}
+
+/* Complete dialog OK button text centering */
+#complete-dialog-ok-btn {
+  text-align: center !important;
+  line-height: 22px !important;
+}
+
+/* Theme label in system sidebar */
+.bts-menu-list-pc-style label[for="system-content-select-btn-12"] {
+  color: var(--accent) !important;
+}
+
+/* -------------------------------------------
+   Patch list selected glow
+   ------------------------------------------- */
+.bts-patch-list-pc-style input[type="radio"]:checked + label {
+  background: linear-gradient(90deg, var(--accent), var(--accent) 4px, transparent 4px, transparent 100%) !important;
+  box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* -------------------------------------------
+   Menu list checked item glow
+   ------------------------------------------- */
+.bts-menu-list-style input[type="radio"]:checked + label {
+  background-color: var(--accent-subtle-bg-hover) !important;
+  box-shadow: inset 3px 0 0 0 var(--accent);
+}
+
+/* -------------------------------------------
+   Disable controls via theme-* classes
+   ------------------------------------------- */
+
+html.theme-no-glow .bts-tab-style div label[checked],
+html.theme-no-glow .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-no-glow .bts-group-button-xs-style input[type="radio"]:checked + label,
+html.theme-no-glow .bts-tap-circle-button-style:hover,
+html.theme-no-glow .bts-dial-style:hover canvas,
+html.theme-no-glow .bts-slider-y-style div:hover,
+html.theme-no-glow .chain-block.isSelected .bgrBlock,
+html.theme-no-glow .chain-block:hover,
+html.theme-no-glow .bts-spinner-small-font-style input[type="text"]:focus,
+html.theme-no-glow #patch-write-btn:hover,
+html.theme-no-glow #patch-clear-btn:hover,
+html.theme-no-glow #top-header-system-btn:hover,
+html.theme-no-glow .ktn-knob-style:hover,
+html.theme-no-glow .ktn-led-on-style,
+html.theme-no-glow .ktn-toggle-button-style input[type="radio"]:checked + label,
+html.theme-no-glow .ktn-menu-button-style input[type="radio"]:checked + label,
+html.theme-no-glow .ktn-latch-button-style input[type="radio"]:checked + label,
+html.theme-no-glow .stompbox-select-box--selected,
+html.theme-no-glow .bts-patch-list-pc-style input[type="radio"]:checked + label,
+html.theme-no-glow .item-tab-style div label[checked],
+html.theme-no-glow .item-tab-style div label:hover,
+html.theme-no-glow .item-push-button-style:hover,
+html.theme-no-glow .bts-select-box-style:hover,
+html.theme-no-glow .item-text-input-style input[type="text"]:focus,
+html.theme-no-glow .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-no-glow .ktn-hidden-spinner-style input[type="text"]:focus {
+  box-shadow: none !important;
+  filter: none !important;
+  text-shadow: none !important;
+  animation: none !important;
+}
+
+html.theme-no-anim .bts-tab-style div label,
+html.theme-no-anim .bts-group-button-small-style label,
+html.theme-no-anim .bts-icon-group-button-style label,
+html.theme-no-anim .bts-tap-circle-button-style,
+html.theme-no-anim .chain-block,
+html.theme-no-anim .bts-dialog-wrapper,
+html.theme-no-anim .bts-popup-wrapper,
+html.theme-no-anim .page-popup-wrapper,
+html.theme-no-anim .page-flexible-style,
+html.theme-no-anim .bts-loading-frame-style {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+html.theme-no-glass .bts-dialog-wrapper,
+html.theme-no-glass .page-popup-wrapper,
+html.theme-no-glass .bts-select-list-style,
+html.theme-no-glass .bts-patch-list-style,
+html.theme-no-glass .bts-numpad-style {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background-color: rgba(0, 0, 0, 0.86) !important;
+}
+
+html.theme-no-header-grad #top-header {
+  background: rgb(49, 58, 71) !important;
+  animation: none !important;
+}
+
+html.theme-no-shimmer .bts-progress-bar-style div {
+  background: var(--accent) !important;
+  animation: none !important;
+}

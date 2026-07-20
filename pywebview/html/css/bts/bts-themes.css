@@ -1,0 +1,479 @@
+/*
+  BTS Themes — color scheme definitions
+  Applied via class on <html>: theme-default, theme-classic, etc.
+*/
+
+/* ===========================================
+   DEFAULT (Cyan) — the original BTS theme
+   =========================================== */
+html.theme-default {
+  --accent: #33D6FF;
+  --accent-secondary: #2EC1E6;
+  --accent-light: #66E5FF;
+  --accent-rgb: 51, 214, 255;
+  --accent-glow: rgba(51, 214, 255, 0.3);
+  --accent-glow-intense: rgba(51, 214, 255, 0.4);
+  --accent-glow-strong: rgba(51, 214, 255, 0.5);
+  --accent-subtle-bg: rgba(51, 214, 255, 0.05);
+  --accent-subtle-bg-hover: rgba(51, 214, 255, 0.08);
+  --accent-subtle-btn-bg: rgba(51, 214, 255, 0.1);
+  --accent-subtle-btn-bg-active: rgba(51, 214, 255, 0.2);
+  --accent-border: rgba(51, 214, 255, 0.5);
+  --accent-border-line: rgba(51, 214, 255, 0.2);
+  --header-bg-start: #313A47;
+  --header-bg-mid: #3B495C;
+  --ambient-glow: rgba(51, 214, 255, 0.03);
+  --sidebar-highlight: #3B495C;
+  --sidebar-hover: #3B495C;
+  --glass-bg: rgba(20, 22, 25, 0.85);
+  --scrollbar-thumb: rgba(51, 214, 255, 0.3);
+  --scrollbar-thumb-hover: rgba(51, 214, 255, 0.6);
+}
+
+/* ===========================================
+   CLASSIC (BOSS Red)
+   =========================================== */
+html.theme-classic {
+  --accent: #E62B0E;
+  --accent-secondary: #CC2200;
+  --accent-light: #FF5533;
+  --accent-rgb: 230, 43, 14;
+  --accent-glow: rgba(230, 43, 14, 0.3);
+  --accent-glow-intense: rgba(230, 43, 14, 0.4);
+  --accent-glow-strong: rgba(230, 43, 14, 0.5);
+  --accent-subtle-bg: rgba(230, 43, 14, 0.05);
+  --accent-subtle-bg-hover: rgba(230, 43, 14, 0.08);
+  --accent-subtle-btn-bg: rgba(230, 43, 14, 0.1);
+  --accent-subtle-btn-bg-active: rgba(230, 43, 14, 0.2);
+  --accent-border: rgba(230, 43, 14, 0.5);
+  --accent-border-line: rgba(230, 43, 14, 0.2);
+  --header-bg-start: #3A2222;
+  --header-bg-mid: #5C3333;
+  --ambient-glow: rgba(230, 43, 14, 0.03);
+  --sidebar-highlight: #3A2A2A;
+  --sidebar-hover: #3A2A2A;
+  --glass-bg: rgba(25, 18, 18, 0.88);
+  --scrollbar-thumb: rgba(230, 43, 14, 0.3);
+  --scrollbar-thumb-hover: rgba(230, 43, 14, 0.6);
+}
+
+/* ===========================================
+   MIDNIGHT (Purple)
+   =========================================== */
+html.theme-midnight {
+  --accent: #BB86FC;
+  --accent-secondary: #A66EFA;
+  --accent-light: #D4A9FF;
+  --accent-rgb: 187, 134, 252;
+  --accent-glow: rgba(187, 134, 252, 0.3);
+  --accent-glow-intense: rgba(187, 134, 252, 0.4);
+  --accent-glow-strong: rgba(187, 134, 252, 0.5);
+  --accent-subtle-bg: rgba(187, 134, 252, 0.05);
+  --accent-subtle-bg-hover: rgba(187, 134, 252, 0.08);
+  --accent-subtle-btn-bg: rgba(187, 134, 252, 0.1);
+  --accent-subtle-btn-bg-active: rgba(187, 134, 252, 0.2);
+  --accent-border: rgba(187, 134, 252, 0.5);
+  --accent-border-line: rgba(187, 134, 252, 0.2);
+  --header-bg-start: #2D2240;
+  --header-bg-mid: #403366;
+  --ambient-glow: rgba(187, 134, 252, 0.03);
+  --sidebar-highlight: #2D2240;
+  --sidebar-hover: #2D2240;
+  --glass-bg: rgba(20, 16, 28, 0.88);
+  --scrollbar-thumb: rgba(187, 134, 252, 0.3);
+  --scrollbar-thumb-hover: rgba(187, 134, 252, 0.6);
+}
+
+/* ===========================================
+   EMERALD (Green)
+   =========================================== */
+html.theme-emerald {
+  --accent: #2ECC71;
+  --accent-secondary: #27AE60;
+  --accent-light: #58E68E;
+  --accent-rgb: 46, 204, 113;
+  --accent-glow: rgba(46, 204, 113, 0.3);
+  --accent-glow-intense: rgba(46, 204, 113, 0.4);
+  --accent-glow-strong: rgba(46, 204, 113, 0.5);
+  --accent-subtle-bg: rgba(46, 204, 113, 0.05);
+  --accent-subtle-bg-hover: rgba(46, 204, 113, 0.08);
+  --accent-subtle-btn-bg: rgba(46, 204, 113, 0.1);
+  --accent-subtle-btn-bg-active: rgba(46, 204, 113, 0.2);
+  --accent-border: rgba(46, 204, 113, 0.5);
+  --accent-border-line: rgba(46, 204, 113, 0.2);
+  --header-bg-start: #1A3A28;
+  --header-bg-mid: #22553A;
+  --ambient-glow: rgba(46, 204, 113, 0.03);
+  --sidebar-highlight: #1A3A28;
+  --sidebar-hover: #1A3A28;
+  --glass-bg: rgba(16, 26, 20, 0.88);
+  --scrollbar-thumb: rgba(46, 204, 113, 0.3);
+  --scrollbar-thumb-hover: rgba(46, 204, 113, 0.6);
+}
+
+/* ===========================================
+   AMBER (Orange/Warm)
+   =========================================== */
+html.theme-amber {
+  --accent: #FF9800;
+  --accent-secondary: #F57C00;
+  --accent-light: #FFB74D;
+  --accent-rgb: 255, 152, 0;
+  --accent-glow: rgba(255, 152, 0, 0.3);
+  --accent-glow-intense: rgba(255, 152, 0, 0.4);
+  --accent-glow-strong: rgba(255, 152, 0, 0.5);
+  --accent-subtle-bg: rgba(255, 152, 0, 0.05);
+  --accent-subtle-bg-hover: rgba(255, 152, 0, 0.08);
+  --accent-subtle-btn-bg: rgba(255, 152, 0, 0.1);
+  --accent-subtle-btn-bg-active: rgba(255, 152, 0, 0.2);
+  --accent-border: rgba(255, 152, 0, 0.5);
+  --accent-border-line: rgba(255, 152, 0, 0.2);
+  --header-bg-start: #3A2A1A;
+  --header-bg-mid: #5C4022;
+  --ambient-glow: rgba(255, 152, 0, 0.03);
+  --sidebar-highlight: #3A2A1A;
+  --sidebar-hover: #3A2A1A;
+  --glass-bg: rgba(26, 20, 14, 0.88);
+  --scrollbar-thumb: rgba(255, 152, 0, 0.3);
+  --scrollbar-thumb-hover: rgba(255, 152, 0, 0.6);
+}
+
+/* ===========================================
+   Override Roland hardcoded colors per theme
+   =========================================== */
+
+/* --- Tabs checked --- */
+html.theme-default .bts-tab-style div label[checked] { color: #33D6FF !important; }
+html.theme-classic .bts-tab-style div label[checked] { color: #E62B0E !important; }
+html.theme-midnight .bts-tab-style div label[checked] { color: #BB86FC !important; }
+html.theme-emerald .bts-tab-style div label[checked] { color: #2ECC71 !important; }
+html.theme-amber .bts-tab-style div label[checked] { color: #FF9800 !important; }
+
+/* --- Legacy item-tab-style: hover + checked --- */
+html.theme-default .item-tab-style div label:hover,
+html.theme-default .item-tab-style div label[checked] { color: #33D6FF !important; }
+html.theme-classic .item-tab-style div label:hover,
+html.theme-classic .item-tab-style div label[checked] { color: #E62B0E !important; }
+html.theme-midnight .item-tab-style div label:hover,
+html.theme-midnight .item-tab-style div label[checked] { color: #BB86FC !important; }
+html.theme-emerald .item-tab-style div label:hover,
+html.theme-emerald .item-tab-style div label[checked] { color: #2ECC71 !important; }
+html.theme-amber .item-tab-style div label:hover,
+html.theme-amber .item-tab-style div label[checked] { color: #FF9800 !important; }
+
+/* --- Group button checked background (BTS) --- */
+html.theme-default .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-default .bts-group-button-xs-style input[type="radio"]:checked + label { background-color: #2EC1E6 !important; }
+html.theme-classic .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-classic .bts-group-button-xs-style input[type="radio"]:checked + label { background-color: #CC2200 !important; }
+html.theme-midnight .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-midnight .bts-group-button-xs-style input[type="radio"]:checked + label { background-color: #A66EFA !important; }
+html.theme-emerald .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-emerald .bts-group-button-xs-style input[type="radio"]:checked + label { background-color: #27AE60 !important; }
+html.theme-amber .bts-group-button-small-style input[type="radio"]:checked + label,
+html.theme-amber .bts-group-button-xs-style input[type="radio"]:checked + label { background-color: #F57C00 !important; }
+
+/* --- Legacy item-group-button-style checked --- */
+html.theme-default .item-group-button-style input[type="radio"]:checked + label { background-color: #2EC1E6 !important; }
+html.theme-classic .item-group-button-style input[type="radio"]:checked + label { background-color: #CC2200 !important; }
+html.theme-midnight .item-group-button-style input[type="radio"]:checked + label { background-color: #A66EFA !important; }
+html.theme-emerald .item-group-button-style input[type="radio"]:checked + label { background-color: #27AE60 !important; }
+html.theme-amber .item-group-button-style input[type="radio"]:checked + label { background-color: #F57C00 !important; }
+
+/* --- KTN navi group button checked --- */
+html.theme-default .ktn-navi-group-button-style input[type="radio"]:checked + label { background-color: #2EC1E6 !important; }
+html.theme-classic .ktn-navi-group-button-style input[type="radio"]:checked + label { background-color: #CC2200 !important; }
+html.theme-midnight .ktn-navi-group-button-style input[type="radio"]:checked + label { background-color: #A66EFA !important; }
+html.theme-emerald .ktn-navi-group-button-style input[type="radio"]:checked + label { background-color: #27AE60 !important; }
+html.theme-amber .ktn-navi-group-button-style input[type="radio"]:checked + label { background-color: #F57C00 !important; }
+
+/* --- KTN menu button checked (color + inset shadow) --- */
+html.theme-default .ktn-menu-button-style input[type="radio"]:checked + label { color: #2EC1E6 !important; box-shadow: 0px 0px 0px 3px #2EC1E6 inset !important; }
+html.theme-classic .ktn-menu-button-style input[type="radio"]:checked + label { color: #CC2200 !important; box-shadow: 0px 0px 0px 3px #CC2200 inset !important; }
+html.theme-midnight .ktn-menu-button-style input[type="radio"]:checked + label { color: #A66EFA !important; box-shadow: 0px 0px 0px 3px #A66EFA inset !important; }
+html.theme-emerald .ktn-menu-button-style input[type="radio"]:checked + label { color: #27AE60 !important; box-shadow: 0px 0px 0px 3px #27AE60 inset !important; }
+html.theme-amber .ktn-menu-button-style input[type="radio"]:checked + label { color: #F57C00 !important; box-shadow: 0px 0px 0px 3px #F57C00 inset !important; }
+
+/* --- KTN latch button checked --- */
+html.theme-default .ktn-latch-button-style input[type="radio"]:checked + label { background-color: #2EC1E6 !important; }
+html.theme-classic .ktn-latch-button-style input[type="radio"]:checked + label { background-color: #CC2200 !important; }
+html.theme-midnight .ktn-latch-button-style input[type="radio"]:checked + label { background-color: #A66EFA !important; }
+html.theme-emerald .ktn-latch-button-style input[type="radio"]:checked + label { background-color: #27AE60 !important; }
+html.theme-amber .ktn-latch-button-style input[type="radio"]:checked + label { background-color: #F57C00 !important; }
+
+/* --- KTN LED on --- */
+html.theme-default .ktn-led-on-style { background-color: #33D6FF !important; border-color: #33D6FF !important; }
+html.theme-default .ktn-led-key-on-style { background-color: #33D6FF !important; }
+html.theme-classic .ktn-led-on-style { background-color: #E62B0E !important; border-color: #E62B0E !important; }
+html.theme-classic .ktn-led-key-on-style { background-color: #E62B0E !important; }
+html.theme-midnight .ktn-led-on-style { background-color: #BB86FC !important; border-color: #BB86FC !important; }
+html.theme-midnight .ktn-led-key-on-style { background-color: #BB86FC !important; }
+html.theme-emerald .ktn-led-on-style { background-color: #2ECC71 !important; border-color: #2ECC71 !important; }
+html.theme-emerald .ktn-led-key-on-style { background-color: #2ECC71 !important; }
+html.theme-amber .ktn-led-on-style { background-color: #FF9800 !important; border-color: #FF9800 !important; }
+html.theme-amber .ktn-led-key-on-style { background-color: #FF9800 !important; }
+
+/* --- KTN toggle button checked --- */
+html.theme-default .ktn-toggle-button-style input[type="radio"]:checked + label { border-color: #33D6FF !important; color: #33D6FF !important; }
+html.theme-classic .ktn-toggle-button-style input[type="radio"]:checked + label { border-color: #E62B0E !important; color: #E62B0E !important; }
+html.theme-midnight .ktn-toggle-button-style input[type="radio"]:checked + label { border-color: #BB86FC !important; color: #BB86FC !important; }
+html.theme-emerald .ktn-toggle-button-style input[type="radio"]:checked + label { border-color: #2ECC71 !important; color: #2ECC71 !important; }
+html.theme-amber .ktn-toggle-button-style input[type="radio"]:checked + label { border-color: #FF9800 !important; color: #FF9800 !important; }
+
+/* --- Progress bar --- */
+html.theme-default .bts-progress-bar-style div { background-color: #33D6FF; }
+html.theme-classic .bts-progress-bar-style div { background-color: #E62B0E; }
+html.theme-midnight .bts-progress-bar-style div { background-color: #BB86FC; }
+html.theme-emerald .bts-progress-bar-style div { background-color: #2ECC71; }
+html.theme-amber .bts-progress-bar-style div { background-color: #FF9800; }
+
+/* --- Slider knob border --- */
+html.theme-default .bts-slider-y-style div { border-color: #33D6FF !important; }
+html.theme-classic .bts-slider-y-style div { border-color: #E62B0E !important; }
+html.theme-midnight .bts-slider-y-style div { border-color: #BB86FC !important; }
+html.theme-emerald .bts-slider-y-style div { border-color: #2ECC71 !important; }
+html.theme-amber .bts-slider-y-style div { border-color: #FF9800 !important; }
+
+/* --- Slider track color property (legacy + BTS) --- */
+html.theme-default .slider-style-main,
+html.theme-default .bts-slider-v-style,
+html.theme-default .bts-slider-y-style,
+html.theme-default .bts-slider-x-style { color: #33D6FF !important; }
+html.theme-classic .slider-style-main,
+html.theme-classic .bts-slider-v-style,
+html.theme-classic .bts-slider-y-style,
+html.theme-classic .bts-slider-x-style { color: #E62B0E !important; }
+html.theme-midnight .slider-style-main,
+html.theme-midnight .bts-slider-v-style,
+html.theme-midnight .bts-slider-y-style,
+html.theme-midnight .bts-slider-x-style { color: #BB86FC !important; }
+html.theme-emerald .slider-style-main,
+html.theme-emerald .bts-slider-v-style,
+html.theme-emerald .bts-slider-y-style,
+html.theme-emerald .bts-slider-x-style { color: #2ECC71 !important; }
+html.theme-amber .slider-style-main,
+html.theme-amber .bts-slider-v-style,
+html.theme-amber .bts-slider-y-style,
+html.theme-amber .bts-slider-x-style { color: #FF9800 !important; }
+
+/* --- Text input focus borders --- */
+html.theme-default .item-text-input-style input[type="text"]:focus,
+html.theme-default .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-default .ktn-hidden-spinner-style input[type="text"]:focus { border-color: #33D6FF !important; }
+html.theme-classic .item-text-input-style input[type="text"]:focus,
+html.theme-classic .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-classic .ktn-hidden-spinner-style input[type="text"]:focus { border-color: #E62B0E !important; }
+html.theme-midnight .item-text-input-style input[type="text"]:focus,
+html.theme-midnight .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-midnight .ktn-hidden-spinner-style input[type="text"]:focus { border-color: #BB86FC !important; }
+html.theme-emerald .item-text-input-style input[type="text"]:focus,
+html.theme-emerald .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-emerald .ktn-hidden-spinner-style input[type="text"]:focus { border-color: #2ECC71 !important; }
+html.theme-amber .item-text-input-style input[type="text"]:focus,
+html.theme-amber .bts-librarian-text-input-style input[type="text"]:focus,
+html.theme-amber .ktn-hidden-spinner-style input[type="text"]:focus { border-color: #FF9800 !important; }
+
+/* --- Push button disabled-blue state --- */
+html.theme-default .item-push-button-style.disabled-blue,
+html.theme-default .bts-librarian-push-button-style.disabled { color: rgba(51, 214, 255, 0.5) !important; border-color: rgba(51, 214, 255, 0.5) !important; }
+html.theme-classic .item-push-button-style.disabled-blue,
+html.theme-classic .bts-librarian-push-button-style.disabled { color: rgba(230, 43, 14, 0.5) !important; border-color: rgba(230, 43, 14, 0.5) !important; }
+html.theme-midnight .item-push-button-style.disabled-blue,
+html.theme-midnight .bts-librarian-push-button-style.disabled { color: rgba(187, 134, 252, 0.5) !important; border-color: rgba(187, 134, 252, 0.5) !important; }
+html.theme-emerald .item-push-button-style.disabled-blue,
+html.theme-emerald .bts-librarian-push-button-style.disabled { color: rgba(46, 204, 113, 0.5) !important; border-color: rgba(46, 204, 113, 0.5) !important; }
+html.theme-amber .item-push-button-style.disabled-blue,
+html.theme-amber .bts-librarian-push-button-style.disabled { color: rgba(255, 152, 0, 0.5) !important; border-color: rgba(255, 152, 0, 0.5) !important; }
+
+/* --- Push button hover (accent-colored) --- */
+html.theme-default .item-push-button-style[style*='color: rgb(51, 214, 255);']:not(.disabled-blue):hover { background-color: rgba(51, 214, 255, 0.32) !important; }
+html.theme-classic .item-push-button-style[style*='color: rgb(230, 43, 14);']:not(.disabled-blue):hover { background-color: rgba(230, 43, 14, 0.32) !important; }
+html.theme-midnight .item-push-button-style[style*='color: rgb(187, 134, 252);']:not(.disabled-blue):hover { background-color: rgba(187, 134, 252, 0.32) !important; }
+html.theme-emerald .item-push-button-style[style*='color: rgb(46, 204, 113);']:not(.disabled-blue):hover { background-color: rgba(46, 204, 113, 0.32) !important; }
+html.theme-amber .item-push-button-style[style*='color: rgb(255, 152, 0);']:not(.disabled-blue):hover { background-color: rgba(255, 152, 0, 0.32) !important; }
+
+/* --- Stompbox select box selected bg + num color --- */
+html.theme-default .stompbox-select-box--selected { background-color: #2EC1E6 !important; }
+html.theme-default .stompbox-select-box__num { color: #2EC1E6 !important; }
+html.theme-classic .stompbox-select-box--selected { background-color: #CC2200 !important; }
+html.theme-classic .stompbox-select-box__num { color: #CC2200 !important; }
+html.theme-midnight .stompbox-select-box--selected { background-color: #A66EFA !important; }
+html.theme-midnight .stompbox-select-box__num { color: #A66EFA !important; }
+html.theme-emerald .stompbox-select-box--selected { background-color: #27AE60 !important; }
+html.theme-emerald .stompbox-select-box__num { color: #27AE60 !important; }
+html.theme-amber .stompbox-select-box--selected { background-color: #F57C00 !important; }
+html.theme-amber .stompbox-select-box__num { color: #F57C00 !important; }
+
+/* --- Patch list selected gradient --- */
+html.theme-default .bts-patch-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #33D6FF, #33D6FF 4px, #3B495C 4px, #3B495C 100%) !important; }
+html.theme-classic .bts-patch-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #E62B0E, #E62B0E 4px, #3A2A2A 4px, #3A2A2A 100%) !important; }
+html.theme-midnight .bts-patch-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #BB86FC, #BB86FC 4px, #2D2240 4px, #2D2240 100%) !important; }
+html.theme-emerald .bts-patch-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #2ECC71, #2ECC71 4px, #1A3A28 4px, #1A3A28 100%) !important; }
+html.theme-amber .bts-patch-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #FF9800, #FF9800 4px, #3A2A1A 4px, #3A2A1A 100%) !important; }
+
+/* --- System menu sidebar selected --- */
+html.theme-default .bts-menu-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #33D6FF, #33D6FF 4px, #3B495C 4px, #3B495C 100%) !important; }
+html.theme-classic .bts-menu-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #E62B0E, #E62B0E 4px, #3A2A2A 4px, #3A2A2A 100%) !important; }
+html.theme-midnight .bts-menu-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #BB86FC, #BB86FC 4px, #2D2240 4px, #2D2240 100%) !important; }
+html.theme-emerald .bts-menu-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #2ECC71, #2ECC71 4px, #1A3A28 4px, #1A3A28 100%) !important; }
+html.theme-amber .bts-menu-list-pc-style input[type="radio"]:checked + label { background: linear-gradient(90deg, #FF9800, #FF9800 4px, #3A2A1A 4px, #3A2A1A 100%) !important; }
+
+/* --- Menu list (checked) --- */
+html.theme-default .bts-menu-list-style input[type="radio"]:checked + label { background-color: rgba(51, 214, 255, 0.12) !important; }
+html.theme-classic .bts-menu-list-style input[type="radio"]:checked + label { background-color: rgba(230, 43, 14, 0.12) !important; }
+html.theme-midnight .bts-menu-list-style input[type="radio"]:checked + label { background-color: rgba(187, 134, 252, 0.12) !important; }
+html.theme-emerald .bts-menu-list-style input[type="radio"]:checked + label { background-color: rgba(46, 204, 113, 0.12) !important; }
+html.theme-amber .bts-menu-list-style input[type="radio"]:checked + label { background-color: rgba(255, 152, 0, 0.12) !important; }
+
+/* --- Dial foreground, track, NA colors --- */
+html.theme-default .bts-dial-style span,
+html.theme-default .bts-dial-dialog-style span,
+html.theme-default .bts-dial-2ctrl-style span,
+html.theme-default .item-dial-style span {
+  color: #33D6FF !important;
+  background-color: rgba(51, 214, 255, 0.2) !important;
+  border-bottom-color: rgba(51, 214, 255, 0.2) !important;
+}
+html.theme-classic .bts-dial-style span,
+html.theme-classic .bts-dial-dialog-style span,
+html.theme-classic .bts-dial-2ctrl-style span,
+html.theme-classic .item-dial-style span {
+  color: #E62B0E !important;
+  background-color: rgba(230, 43, 14, 0.2) !important;
+  border-bottom-color: rgba(230, 43, 14, 0.2) !important;
+}
+html.theme-midnight .bts-dial-style span,
+html.theme-midnight .bts-dial-dialog-style span,
+html.theme-midnight .bts-dial-2ctrl-style span,
+html.theme-midnight .item-dial-style span {
+  color: #BB86FC !important;
+  background-color: rgba(187, 134, 252, 0.2) !important;
+  border-bottom-color: rgba(187, 134, 252, 0.2) !important;
+}
+html.theme-emerald .bts-dial-style span,
+html.theme-emerald .bts-dial-dialog-style span,
+html.theme-emerald .bts-dial-2ctrl-style span,
+html.theme-emerald .item-dial-style span {
+  color: #2ECC71 !important;
+  background-color: rgba(46, 204, 113, 0.2) !important;
+  border-bottom-color: rgba(46, 204, 113, 0.2) !important;
+}
+html.theme-amber .bts-dial-style span,
+html.theme-amber .bts-dial-dialog-style span,
+html.theme-amber .bts-dial-2ctrl-style span,
+html.theme-amber .item-dial-style span {
+  color: #FF9800 !important;
+  background-color: rgba(255, 152, 0, 0.2) !important;
+  border-bottom-color: rgba(255, 152, 0, 0.2) !important;
+}
+
+/* --- Spinner focus border --- */
+html.theme-default .bts-spinner-small-font-style input[type="text"]:focus { border-color: #33D6FF !important; }
+html.theme-classic .bts-spinner-small-font-style input[type="text"]:focus { border-color: #E62B0E !important; }
+html.theme-midnight .bts-spinner-small-font-style input[type="text"]:focus { border-color: #BB86FC !important; }
+html.theme-emerald .bts-spinner-small-font-style input[type="text"]:focus { border-color: #2ECC71 !important; }
+html.theme-amber .bts-spinner-small-font-style input[type="text"]:focus { border-color: #FF9800 !important; }
+
+/* --- Chain block selected --- */
+html.theme-default .chain-block.isSelected .bgrSelected,
+html.theme-default .chain-block.isHovered .bgrSelected { background-color: #33D6FF !important; }
+html.theme-classic .chain-block.isSelected .bgrSelected,
+html.theme-classic .chain-block.isHovered .bgrSelected { background-color: #E62B0E !important; }
+html.theme-midnight .chain-block.isSelected .bgrSelected,
+html.theme-midnight .chain-block.isHovered .bgrSelected { background-color: #BB86FC !important; }
+html.theme-emerald .chain-block.isSelected .bgrSelected,
+html.theme-emerald .chain-block.isHovered .bgrSelected { background-color: #2ECC71 !important; }
+html.theme-amber .chain-block.isSelected .bgrSelected,
+html.theme-amber .chain-block.isHovered .bgrSelected { background-color: #FF9800 !important; }
+
+/* --- Message label links --- */
+html.theme-default .bts-message-label-style a { color: #33D6FF !important; }
+html.theme-classic .bts-message-label-style a { color: #E62B0E !important; }
+html.theme-midnight .bts-message-label-style a { color: #BB86FC !important; }
+html.theme-emerald .bts-message-label-style a { color: #2ECC71 !important; }
+html.theme-amber .bts-message-label-style a { color: #FF9800 !important; }
+
+/* --- Dial 2ctrl gap colors (border-top-color) --- */
+html.theme-default .bts-dial-2ctrl-style span { border-top-color: rgba(51, 214, 255, 0.12) !important; }
+html.theme-classic .bts-dial-2ctrl-style span { border-top-color: rgba(230, 43, 14, 0.12) !important; }
+html.theme-midnight .bts-dial-2ctrl-style span { border-top-color: rgba(187, 134, 252, 0.12) !important; }
+html.theme-emerald .bts-dial-2ctrl-style span { border-top-color: rgba(46, 204, 113, 0.12) !important; }
+html.theme-amber .bts-dial-2ctrl-style span { border-top-color: rgba(255, 152, 0, 0.12) !important; }
+
+/* --- Image-based knobs (sprite) — tinted shadow --- */
+html.theme-default .item-knob-style div,
+html.theme-default .ktn-panel-knob-style div,
+html.theme-default .ktn-select-knob-style div {
+  filter: drop-shadow(0 0 2px rgba(51, 214, 255, 0.4));
+}
+html.theme-classic .item-knob-style div,
+html.theme-classic .ktn-panel-knob-style div,
+html.theme-classic .ktn-select-knob-style div {
+  filter: drop-shadow(0 0 2px rgba(230, 43, 14, 0.4));
+}
+html.theme-midnight .item-knob-style div,
+html.theme-midnight .ktn-panel-knob-style div,
+html.theme-midnight .ktn-select-knob-style div {
+  filter: drop-shadow(0 0 2px rgba(187, 134, 252, 0.4));
+}
+html.theme-emerald .item-knob-style div,
+html.theme-emerald .ktn-panel-knob-style div,
+html.theme-emerald .ktn-select-knob-style div {
+  filter: drop-shadow(0 0 2px rgba(46, 204, 113, 0.4));
+}
+html.theme-amber .item-knob-style div,
+html.theme-amber .ktn-panel-knob-style div,
+html.theme-amber .ktn-select-knob-style div {
+  filter: drop-shadow(0 0 2px rgba(255, 152, 0, 0.4));
+}
+
+/* --- Tone Central selected items: now handled by bts-enhancements.css --- */
+
+/* --- Customs: icon edit mode border --- */
+html.theme-default .icon-item-file-change.editMode .icon-item-file-name { border-color: #33D6FF !important; }
+html.theme-classic .icon-item-file-change.editMode .icon-item-file-name { border-color: #E62B0E !important; }
+html.theme-midnight .icon-item-file-change.editMode .icon-item-file-name { border-color: #BB86FC !important; }
+html.theme-emerald .icon-item-file-change.editMode .icon-item-file-name { border-color: #2ECC71 !important; }
+html.theme-amber .icon-item-file-change.editMode .icon-item-file-name { border-color: #FF9800 !important; }
+
+/* --- Librarian: update patch cell bg --- */
+html.theme-default .librarian-patch-cell-pc.librarian-update-patch-cell-pc,
+html.theme-default #user-patch-select-menu > label.librarian-update-patch-cell-pc { background-color: #33D6FF !important; }
+html.theme-classic .librarian-patch-cell-pc.librarian-update-patch-cell-pc,
+html.theme-classic #user-patch-select-menu > label.librarian-update-patch-cell-pc { background-color: #E62B0E !important; }
+html.theme-midnight .librarian-patch-cell-pc.librarian-update-patch-cell-pc,
+html.theme-midnight #user-patch-select-menu > label.librarian-update-patch-cell-pc { background-color: #BB86FC !important; }
+html.theme-emerald .librarian-patch-cell-pc.librarian-update-patch-cell-pc,
+html.theme-emerald #user-patch-select-menu > label.librarian-update-patch-cell-pc { background-color: #2ECC71 !important; }
+html.theme-amber .librarian-patch-cell-pc.librarian-update-patch-cell-pc,
+html.theme-amber #user-patch-select-menu > label.librarian-update-patch-cell-pc { background-color: #FF9800 !important; }
+
+/* --- Librarian: sortable placeholder --- */
+html.theme-default .librarian-patch-table-pc .sortable-placeholder-pc,
+html.theme-default .librarian-table .ui-sortable-placeholder,
+html.theme-default .librarian-liveset-table .ui-sortable-placeholder { border-color: #33D6FF !important; }
+html.theme-classic .librarian-patch-table-pc .sortable-placeholder-pc,
+html.theme-classic .librarian-table .ui-sortable-placeholder,
+html.theme-classic .librarian-liveset-table .ui-sortable-placeholder { border-color: #E62B0E !important; }
+html.theme-midnight .librarian-patch-table-pc .sortable-placeholder-pc,
+html.theme-midnight .librarian-table .ui-sortable-placeholder,
+html.theme-midnight .librarian-liveset-table .ui-sortable-placeholder { border-color: #BB86FC !important; }
+html.theme-emerald .librarian-patch-table-pc .sortable-placeholder-pc,
+html.theme-emerald .librarian-table .ui-sortable-placeholder,
+html.theme-emerald .librarian-liveset-table .ui-sortable-placeholder { border-color: #2ECC71 !important; }
+html.theme-amber .librarian-patch-table-pc .sortable-placeholder-pc,
+html.theme-amber .librarian-table .ui-sortable-placeholder,
+html.theme-amber .librarian-liveset-table .ui-sortable-placeholder { border-color: #FF9800 !important; }
+
+/* --- Librarian: right border on info block (legacy) --- */
+html.theme-default .librarian-patch-table-pc .librarian-liveset-info-block-pc { border-right-color: #33D6FF !important; }
+html.theme-classic .librarian-patch-table-pc .librarian-liveset-info-block-pc { border-right-color: #E62B0E !important; }
+html.theme-midnight .librarian-patch-table-pc .librarian-liveset-info-block-pc { border-right-color: #BB86FC !important; }
+html.theme-emerald .librarian-patch-table-pc .librarian-liveset-info-block-pc { border-right-color: #2ECC71 !important; }
+html.theme-amber .librarian-patch-table-pc .librarian-liveset-info-block-pc { border-right-color: #FF9800 !important; }
+
+/* --- Theme selector centering --- */
+#themes-select label {
+  line-height: 28px !important;
+  padding: 0 !important;
+}
